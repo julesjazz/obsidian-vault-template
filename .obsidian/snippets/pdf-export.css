@@ -1,0 +1,73 @@
+/* pdf-export.css */
+/* Plain black on white for PDF export only; screen styles are untouched */
+
+@media print {
+  body,
+  body.theme-dark,
+  body.theme-light {
+    --h1-color: #000;
+    --h2-color: #000;
+    --h3-color: #000;
+    --h4-color: #000;
+    --h5-color: #000;
+    --h6-color: #000;
+    --code-block-bg: #f6f6f6;
+    --code-block-fg: #000;
+    --code-inline-bg: #f0f0f0;
+    --code-inline-fg: #000;
+    --code-border: #ccc;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  /* text, bold */
+  .markdown-rendered,
+  .markdown-rendered strong {
+    color: #000 !important;
+    text-shadow: none !important;
+  }
+}
+
+/* headings and bold: plain black bold (print media + Obsidian's .print export wrapper) */
+@media print {
+  .markdown-rendered :is(h1, h2, h3, h4, h5, h6),
+  .markdown-rendered :is(h1, h2, h3, h4, h5, h6) *,
+  .markdown-rendered strong {
+    color: #000 !important;
+    font-weight: 700 !important;
+  }
+}
+.print {
+  --h1-color: #000;
+  --h2-color: #000;
+  --h3-color: #000;
+  --h4-color: #000;
+  --h5-color: #000;
+  --h6-color: #000;
+}
+.print .markdown-rendered :is(h1, h2, h3, h4, h5, h6),
+.print .markdown-rendered :is(h1, h2, h3, h4, h5, h6) *,
+.print .markdown-rendered strong {
+  color: #000 !important;
+  font-weight: 700 !important;
+}
+
+@media print {
+
+  /* blockquotes: grey bar, no fill */
+  .markdown-rendered blockquote {
+    border-color: #999 !important;
+    background-color: transparent !important;
+    color: #000 !important;
+  }
+
+  /* links: plain dark blue */
+  .markdown-rendered a {
+    color: #1a4fa0 !important;
+  }
+
+  /* code syntax colors: plain black */
+  .markdown-rendered .token {
+    color: #000 !important;
+  }
+}

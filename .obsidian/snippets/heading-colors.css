@@ -1,0 +1,73 @@
+/* heading-colors.css */
+/* Dracula for Obsidian heading colors on the default theme */
+/* previous GitHub greens: #7ee787 #5dbe6e #3d9e55 #2d7a40 */
+
+body {
+  --h1-color: #ff79c6; /* pink */
+  --h2-color: #bd93f9; /* purple */
+  --h3-color: #ff5555; /* red */
+  --h4-color: #ffb86c; /* orange */
+  --h5-color: #50fa7b; /* green */
+  --h6-color: #8be9fd; /* cyan */
+
+  /* Dracula-style typography; body text stays on the default font */
+  /* mono: Caskaydia (mac), Menlo (iOS), Cascadia Mono (Windows) */
+  --font-monospace-theme: "CaskaydiaCove Nerd Font Mono", "CaskaydiaCove NFM", Menlo, "Cascadia Mono", monospace;
+
+  /* headings: Avenir (mac/iOS), Segoe UI (Windows), medium weight, small size steps */
+  --heading-font: Avenir, "Avenir Next", "Segoe UI", sans-serif;
+  --h1-font: var(--heading-font);
+  --h2-font: var(--heading-font);
+  --h3-font: var(--heading-font);
+  --h4-font: var(--heading-font);
+  --h5-font: var(--heading-font);
+  --h6-font: var(--heading-font);
+  --h1-weight: 500;
+  --h2-weight: 500;
+  --h3-weight: 500;
+  --h4-weight: 500;
+  --h5-weight: 500;
+  --h6-weight: 500;
+  --h1-size: 1.8em;   /* was 1.5 */
+  --h2-size: 1.65em;  /* was 1.38 */
+  --h3-size: 1.5em;   /* was 1.26 */
+  --h4-size: 1.4em;   /* was 1.16 */
+  --h5-size: 1.3em;   /* was 1.08 */
+  --h6-size: 1.25em;  /* was 1.03 */
+}
+
+/* faint rule under H1-H3 in the heading's own color */
+.markdown-rendered h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  border-bottom: 1px solid color-mix(in srgb, var(--h1-color) 25%, transparent);
+  padding-bottom: 0.1em;
+}
+.markdown-rendered h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  border-bottom: 1px solid color-mix(in srgb, var(--h2-color) 25%, transparent);
+  padding-bottom: 0.1em;
+}
+.markdown-rendered h3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  border-bottom: 1px solid color-mix(in srgb, var(--h3-color) 25%, transparent);
+  padding-bottom: 0.1em;
+}
+
+/* keep `code` mono inside headings */
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6) code,
+.markdown-source-view.mod-cm6 .HyperMD-header .cm-inline-code {
+  font-family: var(--font-monospace) !important;
+}
+
+/* heading `code` at 0.875 of the heading size in both views */
+/* reading view: relative to the heading */
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6) code {
+  font-size: 0.875em;
+}
+/* live preview: each span carries the heading size, so scale from it */
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-1 { font-size: calc(var(--h1-size) * 0.875); }
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-2 { font-size: calc(var(--h2-size) * 0.875); }
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-3 { font-size: calc(var(--h3-size) * 0.875); }
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-4 { font-size: calc(var(--h4-size) * 0.875); }
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-5 { font-size: calc(var(--h5-size) * 0.875); }
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-header-6 { font-size: calc(var(--h6-size) * 0.875); }

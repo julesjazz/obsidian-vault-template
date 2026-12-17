@@ -1,0 +1,17 @@
+# per-device Obsidian state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache/
+.trash/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+
+# plugin and theme code: installed from Obsidian, not shipped (settings in data.json are kept)
+.obsidian/plugins/**/main.js
+.obsidian/plugins/**/styles.css
+.obsidian/plugins/**/manifest.json
+.obsidian/themes/

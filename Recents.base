@@ -1,0 +1,19 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - and:
+            - file.folder != "assets"
+            - file.folder != "assets/templates"
+            - file.ext != "base"
+            - file.ext.contains("md")
+    order:
+      - file.name
+      - file.tags
+      - file.backlinks
+      - modified
+      - type
+    sort:
+      - property: file.mtime
+        direction: DESC

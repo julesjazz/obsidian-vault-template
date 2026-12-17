@@ -1,0 +1,25 @@
+/* line-width.css */
+/* Default readable line width + per-note overrides via cssclasses frontmatter */
+/* Usage: cssclasses: narrow | wide | full */
+
+body {
+  --file-line-width: 900px;
+}
+
+/* narrow: 700px (obsidian default) */
+.narrow .cm-sizer,
+.narrow .markdown-preview-sizer {
+  max-width: 700px;
+}
+
+/* wide: 1200px */
+.wide .cm-sizer,
+.wide .markdown-preview-sizer {
+  max-width: 1200px;
+}
+
+/* full: no max width */
+.full .cm-sizer,
+.full .markdown-preview-sizer {
+  max-width: 100%;
+}

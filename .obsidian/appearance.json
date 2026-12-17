@@ -1,0 +1,15 @@
+{
+  "showRibbon": true,
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "monospaceFontFamily": "CaskaydiaCove Nerd Font Mono,Menlo",
+  "cssTheme": "",
+  "translucency": true,
+  "enabledCssSnippets": [
+    "bold-color",
+    "blockquote-header-color",
+    "line-width",
+    "heading-colors"
+  ],
+  "baseFontSizeAction": true
+}

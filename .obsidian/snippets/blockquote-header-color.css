@@ -1,0 +1,20 @@
+/* blockquote-header-color.css */
+/* Green accent border, subtle light background, default text color */
+
+/* Reading view */
+.markdown-rendered blockquote {
+  border-color: var(--h1-color, var(--color-accent));
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+  padding: 0.6em 1em;
+}
+
+/* Live preview */
+.markdown-source-view.is-live-preview .cm-line.HyperMD-quote {
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  padding: 0.3em 1em;
+}
+
+.cm-blockquote-border {
+  border-color: var(--h1-color, var(--color-accent));
+}

@@ -1,0 +1,15 @@
+/* bold-color.css */
+/* Dracula green bold text, no glow for crisper reading */
+/* previous: #e07b3a orange with text-shadow glow */
+
+/* Reading view */
+.markdown-rendered strong,
+.markdown-rendered blockquote strong {
+  color: #50fa7b;
+}
+
+/* Live preview & source mode */
+.cm-strong,
+.markdown-source-view.mod-cm6 .HyperMD-quote .cm-strong {
+  color: #50fa7b;
+}
